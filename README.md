@@ -94,7 +94,7 @@ Practicing reconnaissance, scanning, and exploitation techniques in controlled e
   Security audits and compliance assessments
   
 - **Cybersecurity Instructor** — Tutor-ESA  
-  Taught CEH certification prep to US-based students
+  Taught cybersecurity to international students
 
 ---
 
@@ -103,10 +103,6 @@ Practicing reconnaissance, scanning, and exploitation techniques in controlled e
 **Active Certifications:**
 - ISC2 Certified in Cybersecurity (CC)
 - APIsec University — API Penetration Testing
-
-**In Progress:**
-- Certified Ethical Hacker (CEH) v13
-- eLearnSecurity Junior Penetration Tester (eJPT)
 
 **Training Platforms:**
 - **TryHackMe:** Top 5% global ranking | 112 rooms completed | Red Team learning path
