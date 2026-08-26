@@ -1,168 +1,111 @@
-# Shaheer Hussain | Cybersecurity Analyst & AI Developer
+# Shaheer Hussain
 
-**Offensive Security + Intelligent Automation**
+**Cybersecurity Analyst · AI Security Engineer**
 
-Building AI-powered security tools while practicing penetration testing and threat detection. Currently executing a [90-day public build plan](https://github.com/Shaheer-Cybersec/ai-cybersecurity-journey) to ship 10+ projects at the intersection of both disciplines.
+I build AI tooling for security operations — log triage, threat intel automation, recon — and I break things to understand how to defend them. Two years professional experience across SOC work and web application VAPT, currently shipping a [90-day public build plan](https://github.com/Shaheer-Cybersec/ai-cybersecurity-journey) of 10+ tools at that intersection.
 
-🔗 **All platforms:** [linktr.ee/shaheersec](https://linktr.ee/shaheersec)  
-🎯 **TryHackMe:** Top 5% | 112 rooms | 16 badges  
-📍 **Based in:**  Pakistan | Open to remote work
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shaheer_Hussain-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shaheer-hussain-ch-2906601a0/)
+[![Email](https://img.shields.io/badge/Email-shaheersec6@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:shaheersec6@gmail.com)
+[![Links](https://img.shields.io/badge/All_platforms-linktr.ee/shaheersec-39E09B?style=flat-square&logo=linktree&logoColor=white)](https://linktr.ee/shaheersec)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-Top_5%25_·_112_rooms-212C42?style=flat-square&logo=tryhackme&logoColor=white)](https://tryhackme.com/)
+
+📍 Pakistan (Rawalpindi/Islamabad) · Open to remote
 
 ---
 
-## 🤖 AI Security Tools
+## Experience
 
-### [AI Log Analyzer](https://github.com/Shaheer-Cybersec/ai-log-analyzer-langchain) 
-**LangChain • Ollama (Llama 3.1) • 100% Local**
+| Role | Organization | Focus |
+|---|---|---|
+| Cybersecurity Analyst / Pentesting Intern | Sybrid (Lakson Group) | Vulnerability assessment, penetration testing, security documentation |
+| IT Security Consultant | iCase | Security audits, compliance assessment |
+| Cybersecurity Instructor | Tutor-ESA | Taught cybersecurity to international students |
 
-Query security logs in natural language. Ask "Show failed SSH attempts from China in last hour" and get instant threat analysis. Built for SOC teams who need fast log triage without cloud dependencies.
+**Certifications:** ISC2 Certified in Cybersecurity (CC) · APIsec University — API Penetration Testing  
+**Training:** TryHackMe (Top 5% global, 112 rooms, Red Team path) · HackTheBox (offensive path, active)
 
-**Key Features:**
-- Natural language log queries
-- Threat severity scoring
-- Zero API costs (local Ollama)
-- Privacy-first (no data leaves your network)
+---
 
-```python
-# Talk to your logs like a SOC analyst
+## AI Security Tools
+
+### [AI Log Analyzer](https://github.com/Shaheer-Cybersec/ai-log-analyzer-langchain)
+`LangChain` `Ollama / Llama 3.1` `runs fully local`
+
+Query security logs in plain English. Ask for failed SSH attempts from a given country in the last hour and get back scored threat analysis. Built for SOC triage where sending logs to a cloud API isn't an option — no data leaves the network, no API bill.
+
+```
 "Identify brute force patterns in authentication logs"
-"Summarize critical security events from last 24 hours"
+"Summarize critical security events from the last 24 hours"
 "Find lateral movement indicators"
 ```
 
----
+### [Security News Aggregator](https://github.com/Shaheer-Cybersec/security-news-aggregator-n8n)
+`n8n` `CISA KEV API` `Slack`
 
-### [Security News Aggregator](https://github.com/Shaheer-Cybersec/security-news-aggregator-n8n) 
-**n8n • CISA KEV API • Slack Integration**
+Monitors the CISA Known Exploited Vulnerabilities catalog, filters by severity, and pushes only what's actionable into Slack. Scheduled and unattended.
 
-Automated CISA Known Exploited Vulnerabilities monitoring. Pulls CVEs by severity, filters noise, delivers actionable intel to Slack. Set it and forget it.
+### [ReconX](https://github.com/Shaheer-Cybersec/ReconX)
+`Python` `MIT`
 
----
-
-### [ReconX](https://github.com/Shaheer-Cybersec/ReconX) — OWASP Top 10 Scanner
-**Python • MIT Licensed**
-
-Automated web application reconnaissance and vulnerability scanner for penetration testing workflows. Streamlines initial recon phase.
+Automated web application reconnaissance and OWASP Top 10 scanning for the early phase of a pentest engagement.
 
 ---
 
-## 🔒 Offensive Security Work
+## Security Labs & Detection Work
 
-### [EULE-IDPS](https://github.com/Shaheer-Cybersec/EULE-IDPS) — Network Intrusion Detection
-**Wazuh • Snort • Real-time Monitoring**
+### [EULE-IDPS](https://github.com/Shaheer-Cybersec/EULE-IDPS)
+`Wazuh` `Snort`
 
-Intrusion detection and prevention system developed as final year project. Real-time network monitoring with custom detection rules.
-
----
+Network intrusion detection and prevention system built as a final year project — real-time monitoring with custom detection rules.
 
 ### [Active Directory Lab](https://github.com/Shaheer-Cybersec/Active-Directory-Lab)
-**Windows Server • Kali Linux • MITRE ATT&CK**
+`Windows Server` `Kali` `MITRE ATT&CK`
 
-Simulated enterprise AD environment for practicing:
-- Kerberoasting
-- Pass-the-Hash attacks
-- Golden Ticket attacks
-- Lateral movement techniques
-- MITRE ATT&CK mapping
-
-20+ commits documenting attack chains and defensive countermeasures.
-
----
+Simulated enterprise AD environment. 20+ commits documenting attack chains and the countermeasures for each: Kerberoasting, Pass-the-Hash, Golden Ticket, lateral movement — all mapped to ATT&CK techniques.
 
 ### [Splunk SOC Detection Lab](https://github.com/Shaheer-Cybersec/splunk-soc-detection-lab)
-**Splunk SIEM • Custom Detection Rules**
+`Splunk`
 
-Built custom detection rules for common attack patterns. Hands-on SIEM work simulating SOC analyst workflows.
-
----
+Custom detection rules for common attack patterns, written against a simulated SOC analyst workflow.
 
 ### [Network Enumeration Lab](https://github.com/Shaheer-Cybersec/network-enumeration-lab)
-**Kali Linux • Metasploitable • Penetration Testing**
+`Kali` `Metasploitable`
 
-Practicing reconnaissance, scanning, and exploitation techniques in controlled environment.
-
----
-
-## 💼 Professional Background
-
-**Cybersecurity since 2018 · 2 years professional (SOC + Web App VAPT)**
-
-- **Cybersecurity Analyst/Pentesting Intern** — Sybrid (Lakson Group)  
-  Vulnerability assessments, penetration testing, security documentation
-  
-- **IT Security Consultant** — iCase  
-  Security audits and compliance assessments
-  
-- **Cybersecurity Instructor** — Tutor-ESA  
-  Taught cybersecurity to international students
+Reconnaissance, scanning, and exploitation practice in a controlled environment.
 
 ---
 
-## 🎓 Credentials
+## Stack
 
-**Active Certifications:**
-- ISC2 Certified in Cybersecurity (CC)
-- APIsec University — API Penetration Testing
-
-**Training Platforms:**
-- **TryHackMe:** Top 5% global ranking | 112 rooms completed | Red Team learning path
-- **HackTheBox:** Active offensive security path
+**AI & automation** — LangChain, LangGraph, Ollama, Claude API, Python, n8n, Docker  
+**Offensive** — Burp Suite, Metasploit, Nmap, Wireshark, Kerberos attacks, API testing, AD exploitation  
+**Detection & defense** — Splunk, Wazuh, Snort, MITRE ATT&CK, SIEM operations, log analysis  
+**Environments** — Kali Linux, Windows Server, VMware, VirtualBox, Git
 
 ---
 
-## 🛠️ Technical Stack
+## What I'm Working On
 
-### AI & Automation
-**LangChain** • **LangGraph** • **Ollama** • **Python** • **Claude API** • **n8n** • **Docker**
+A 90-day plan to ship 10+ AI-powered security tools in public — roadmap and progress in [ai-cybersecurity-journey](https://github.com/Shaheer-Cybersec/ai-cybersecurity-journey).
 
-### Offensive Security
-**Burp Suite** • **Metasploit** • **Nmap** • **Wireshark** • **Kerberos attacks** • **API testing** • **Active Directory exploitation**
-
-### Detection & Defense
-**Splunk** • **Wazuh** • **Snort** • **MITRE ATT&CK** • **Log analysis** • **SIEM operations**
-
-### Environments
-**Kali Linux** • **Windows Server** • **VMware** • **Virtualbox** • **Git/GitHub**
+The bet behind it: SOC teams are buried in log volume that LLMs can triage in seconds, and recon is the slowest manual part of a pentest. Very few security people are building here yet.
 
 ---
 
-## 🚀 Current Focus: 90-Day Build Plan
+## Open To
 
-**Goal:** Ship 10+ AI-powered cybersecurity tools while documenting everything publicly.
+Security Analyst · Penetration Tester · AI Security Engineer — remote preferred.
 
-**Roadmap:** [ai-cybersecurity-journey](https://github.com/Shaheer-Cybersec/ai-cybersecurity-journey)
-
-**Why this combination matters:**
-- Traditional security tools are reactive → AI enables proactive threat hunting
-- SOC teams drowning in logs → LLMs provide instant analysis
-- Manual pentesting is slow → AI accelerates reconnaissance
-- Most security professionals ignore AI → competitive advantage
-
-**Building in public.** 
+📧 [shaheersec6@gmail.com](mailto:shaheersec6@gmail.com) · 🔗 [linktr.ee/shaheersec](https://linktr.ee/shaheersec)
 
 ---
 
-## 📬 Let's Connect
-
-**Seeking:** Security Analyst | Penetration Tester | AI Security Engineer roles  
-**Work Mode:** Remote preferred | Rawalpindi/Islamabad available  
-
-
-📧 **Email:** shaheersec6@gmail.com  
-🔗 **All platforms:** [linktr.ee/shaheersec](https://linktr.ee/shaheersec)  
-💼 **LinkedIn:** [Shaheer Hussain](https://www.linkedin.com/in/shaheer-hussain-ch-2906601a0/)
-
----
-
-## 📊 GitHub Activity
+<div align="center">
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Shaheer-Cybersec&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true)
 
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=Shaheer-Cybersec&theme=radical&hide_border=true)
+![Streak](https://streak-stats.demolab.com/?user=Shaheer-Cybersec&theme=radical&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Shaheer-Cybersec&layout=compact&theme=radical&hide_border=true)
 
----
-
-**Cybersecurity Analyst & AI Developer**  
-
+</div>
